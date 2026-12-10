@@ -1,6 +1,6 @@
 {
-  name = "SoH-Dewey-Bravo";
-  version = "9.3.1";
-  asset = "SoH-Dewey-Bravo.appimage";
-  hash = "sha256-5Lt3XJoMNinrrFfktsy6bQtiHXGrIB6RBazu+RQa0fQ=";
+  name = "SoH-Dewey-Charlie";
+  version = "9.3.2";
+  asset = "SoH-Dewey-Charlie.appimage";
+  hash = "sha256-R/1g+bG1C+Q4LIEdaUO5vSnWZuTgclDaxwkmxv0f04w=";
 }
